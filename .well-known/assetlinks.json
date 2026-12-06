@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.elvisgames.royalchessarena",
+    "sha256_cert_fingerprints": ["6A:73:7F:1B:4A:30:BE:5C:9E:31:2C:A9:29:EF:CB:DD:E8:47:3B:B5:36:4C:98:F1:3D:03:83:74:5C:0C:8E:6F"]
+  }
+}]
