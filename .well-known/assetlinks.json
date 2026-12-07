@@ -5,4 +5,14 @@
     "package_name": "com.elvisgames.royalchessarena",
     "sha256_cert_fingerprints": ["6A:73:7F:1B:4A:30:BE:5C:9E:31:2C:A9:29:EF:CB:DD:E8:47:3B:B5:36:4C:98:F1:3D:03:83:74:5C:0C:8E:6F"]
   }
+},
+{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.elvisgames.royalcheckers",
+    "sha256_cert_fingerprints": [
+      "9C:40:A1:B4:00:28:F0:58:83:84:0A:F7:BE:27:F5:47:5B:6E:02:78:01:4A:2D:AB:0D:50:E1:F3:4F:A1:84:73"
+    ]
+  }
 }]
